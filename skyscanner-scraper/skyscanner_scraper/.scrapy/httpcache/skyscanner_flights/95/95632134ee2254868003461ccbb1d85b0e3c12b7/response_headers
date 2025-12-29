@@ -1,0 +1,9 @@
+Content-Type: text/html
+Server: Microsoft-IIS/10.0
+Date: Thu, 18 Dec 2025 11:48:24 GMT
+Via: 1.1 google
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Accept-Ranges: none
+X-Client-Geo-Location: IN,Noida
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000

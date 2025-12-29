@@ -1,0 +1,36 @@
+Content-Type: text/plain; charset=utf-8
+Server: istio-envoy
+Date: Thu, 18 Dec 2025 10:38:25 GMT
+Set-Cookie: _pxhd=Tq9/7o9lLklpJcbVJm6oUU9IYHnqUxKbfVYCZkB94Y4kfuLpNQyYWNjKsTjK-uzIf/g85JnKUUc2qot9MHVkAw==:GsX/9LLKAfPDhSdv9JnrBRVb0hwfWfKisAv2P1unfVuswQVitzf1pUPSzM/PMEYP16v426NcanyiAwQnHkIAQtZAKhDHNWN3D1jdAFeIStE=; Expires=Fri, 18-Dec-26 10:38:25 GMT; Path=/
+Set-Cookie: traveller_context=4302ed7e-e707-4cb0-9e0b-95c868fcd0f5; Max-Age=63072000; Path=/; Expires=Sat, 18 Dec 2027 10:38:25 GMT; SameSite=Lax
+Set-Cookie: __Secure-anon_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImM3ZGZlYjI2LTlmZjUtNDY4OC1iYjc3LWRiNTY2NWUyNjFkZSJ9.eyJhenAiOiIyNWM3MGZmZDAwN2JkOGQzODM3NyIsImh0dHBzOi8vc2t5c2Nhbm5lci5uZXQvbG9naW5UeXBlIjoiYW5vbnltb3VzIiwiaHR0cHM6Ly9za3lzY2FubmVyLm5ldC91dGlkIjoiNDMwMmVkN2UtZTcwNy00Y2IwLTllMGItOTVjODY4ZmNkMGY1IiwiaHR0cHM6Ly9za3lzY2FubmVyLm5ldC9jc3JmIjoiZjg4ZDFmNmE2OGRmYTJlODljNzM2ZDc5ZTU4ZTYzZTIiLCJodHRwczovL3NreXNjYW5uZXIubmV0L2p0aSI6IjJiYzc5OTIwLWYzZmEtNGI5Ny04M2YyLTBhM2UzMmUxZGU5OSIsImlhdCI6MTc2NjA1NDMwNSwiZXhwIjoxODI5MTI2MzA1LCJhdWQiOiJodHRwczovL2dhdGV3YXkuc2t5c2Nhbm5lci5uZXQvaWRlbnRpdHkiLCJpc3MiOiJodHRwczovL3d3dy5za3lzY2FubmVyLm5ldC9zdHRjL2lkZW50aXR5L2p3a3MvcHJvZC8ifQ.MXVwlJ_7Hnee37e5OqUP5fYiDp54pjvjpS-TdEKjIy0CF8qpI_8tnb9Jii87-wVutLJgMXZ9Z0bgcYFTJFESfHWLVZ_dLyTiuTfSvCVmZTMEvmHilci_unTYSMV3dIKMau278Nd0t01r2dSS-i2qbkTc3QdmcakRJl_nz93t6qeWKfjh6TMK4wkw2Ys1g4gOpoIY7K9wtzaIYihtFZm6vpVm1z-aYnwOi3bzpJOyCOZ2Ivogt4ZbQ8W4adZzVqOZI4fol1J6cQtKl8p0ZpWnvRlpPVPnfTyXKhOHdMJX58ymzQR-4CFLbHN9NSGlTOqWz2C3DYJtKp-P5qqyWTzFeA; Max-Age=63072000; Path=/; Expires=Sat, 18 Dec 2027 10:38:25 GMT; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: __Secure-anon_csrf_token=f88d1f6a68dfa2e89c736d79e58e63e2; Max-Age=63072000; Path=/; Expires=Sat, 18 Dec 2027 10:38:25 GMT; Secure; SameSite=Strict
+Set-Cookie: ssculture=locale:::en-GB&market:::IN&currency:::INR; Max-Age=15552000; Path=/; Expires=Tue, 16 Jun 2026 10:38:25 GMT
+Set-Cookie: scanner=currency:::INR; Max-Age=864000; Path=/; Expires=Sun, 28 Dec 2025 10:38:25 GMT
+Set-Cookie: jha=CAISaAj+r4/KBhIIODMwNTEzNDUYobOPygYgACoCSU4yBWVuLUdCOABCA0lOUlIHdW5rbm93bloGcm9ib3RzYAFoAHAAeACAAQCIAQCSAQVjby5pbpoBFHd3dy5za3lzY2FubmVyLmNvLmlu; Max-Age=15724800; Path=/; Expires=Thu, 18 Jun 2026 10:38:25 GMT
+Set-Cookie: ssaboverrides=; Max-Age=43200; Path=/; Expires=Thu, 18 Dec 2025 22:38:25 GMT
+Set-Cookie: abgroup=83051345; Max-Age=2419200; Path=/; Expires=Thu, 15 Jan 2026 10:38:25 GMT; HttpOnly
+Set-Cookie: experiment_allocation_id=73f72782896e66834cfba56527e92b8c195d32f8d6f30b7427e58bc066644253; Max-Age=63072000; Path=/; Expires=Sat, 18 Dec 2027 10:38:25 GMT
+Set-Cookie: __Secure-ska=7a8f90f3-d382-4b2d-88f6-7c61b69acd70; Max-Age=63072000; Path=/; Expires=Sat, 18 Dec 2027 10:38:25 GMT; HttpOnly; Secure
+Set-Cookie: device_guid=7a8f90f3-d382-4b2d-88f6-7c61b69acd70; Max-Age=63072000; Path=/; Expires=Sat, 18 Dec 2027 10:38:25 GMT
+X-Download-Options: noopen
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Content-Language: en
+Cache-Control: no-cache, no-store,private
+Pragma: no-cache
+Expires: -1
+Etag: W/"29ba-MAW3zXe1tdUAlaffJ01DFSLohiY"
+X-Envoy-Upstream-Service-Time: 155
+X-Microsite: laserbeak
+X-Request-Handler-Origin-Region: ap-southeast-1
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 e79cf5700ed09431e82cb22fce119f66.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: DEL51-P4
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: AfHOU3G5gmxDM4XHHGwW-9EmxG-hmFVi6fHmzHdIugpumBiyDwijMw==
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Accept-Ch: Sec-CH-UA-Model

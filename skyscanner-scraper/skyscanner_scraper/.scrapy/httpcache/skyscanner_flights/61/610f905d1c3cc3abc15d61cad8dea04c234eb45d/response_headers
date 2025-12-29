@@ -1,0 +1,36 @@
+Content-Type: text/html; charset=utf-8
+Server: istio-envoy
+Date: Sat, 20 Dec 2025 13:52:41 GMT
+Set-Cookie: _pxhd=jwOTeTwDrdLvaxH6rG7So6fi1zOljtLFAAbYe0c8U2C7odNPaB-MC/IvT0fFYOmTEsnIqI2fFNJQsiq4uBJ0BA==:kjVHfIwRut8cBlvjsmn/NmrHqtJxsxFW5f33Reb6PZIFSCEGfTNQtjABM2tMoSeHmq/d3uhsTUQfkueYsIoBVhQgtLdBVrcyDNxAAuGWRvU=; Expires=Sun, 20-Dec-26 13:52:41 GMT; Path=/
+Set-Cookie: jha=CAIScwjF5pjKBhIINDUzMTA2MTYYqdSaygYgACoCSU4yBWVuLUdCOABCA0lOUlIHdW5rbm93bloRcG9rZW1vbi1ub3QtZm91bmRgAWgAcAB4AIABAIgBAJIBBWNvLmlumgEUd3d3LnNreXNjYW5uZXIuY28uaW4=; Max-Age=15724800; Path=/; Expires=Sat, 20 Jun 2026 13:52:41 GMT
+Set-Cookie: traveller_context=ef35840e-97ff-4458-988b-779d4df26bf0; Max-Age=63072000; Path=/; Expires=Mon, 20 Dec 2027 13:52:41 GMT; SameSite=Lax
+Set-Cookie: __Secure-anon_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImM3ZGZlYjI2LTlmZjUtNDY4OC1iYjc3LWRiNTY2NWUyNjFkZSJ9.eyJhenAiOiIyNWM3MGZmZDAwN2JkOGQzODM3NyIsImh0dHBzOi8vc2t5c2Nhbm5lci5uZXQvbG9naW5UeXBlIjoiYW5vbnltb3VzIiwiaHR0cHM6Ly9za3lzY2FubmVyLm5ldC91dGlkIjoiZWYzNTg0MGUtOTdmZi00NDU4LTk4OGItNzc5ZDRkZjI2YmYwIiwiaHR0cHM6Ly9za3lzY2FubmVyLm5ldC9jc3JmIjoiZDE1OTQ1ODFiYThkN2E5YzhmMjUzZDgzOTdlOGM3ZGIiLCJodHRwczovL3NreXNjYW5uZXIubmV0L2p0aSI6IjcxOGNmMTdjLWUwM2YtNDhlMy1iODc4LWNiZWJjMWJiNzk4NSIsImlhdCI6MTc2NjIzODc2MSwiZXhwIjoxODI5MzEwNzYxLCJhdWQiOiJodHRwczovL2dhdGV3YXkuc2t5c2Nhbm5lci5uZXQvaWRlbnRpdHkiLCJpc3MiOiJodHRwczovL3d3dy5za3lzY2FubmVyLm5ldC9zdHRjL2lkZW50aXR5L2p3a3MvcHJvZC8ifQ.U6u20DRjnN47hv_-vdMLysIePNdI-KkcsCwCpQ8YUk2OPw8iPAEcjiQeRvM0KJPr79Ias47RHNF9zh1-Ec1aJk6AdizRTWBIfrcuxYye2e89E0SYqyx0fAWqzj015KL7xU93VX9Fl76ya4rv4tLZ_PpN2lyyCUOSwpvyLNor5IcJ4eTseDx7zNdMFcykVKh-ZzYqridvNRPxgnCfXU3Bs5L-3HG2q3vx1yz_bSsoYquOn0ZIp55b8FtBdWmArpwNdTiwoIn_5NhNN0r2nZFdLgwWh6vDhEkcd1HwtvmqlemRD5q5QFiQ8xMhcoZYzjDJ1SL7rdCl_0sD5mf2Qz1CeQ; Max-Age=63072000; Path=/; Expires=Mon, 20 Dec 2027 13:52:41 GMT; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: __Secure-anon_csrf_token=d1594581ba8d7a9c8f253d8397e8c7db; Max-Age=63072000; Path=/; Expires=Mon, 20 Dec 2027 13:52:41 GMT; Secure; SameSite=Strict
+Set-Cookie: experiment_allocation_id=36ce44966ee72ccd9b4e2cc82364db496628476adcaa4d2f7f1b1602604b96b1; Max-Age=63072000; Path=/; Expires=Mon, 20 Dec 2027 13:52:41 GMT
+Set-Cookie: ssculture=locale:::en-GB&market:::IN&currency:::INR; Max-Age=15552000; Path=/; Expires=Thu, 18 Jun 2026 13:52:41 GMT
+Set-Cookie: scanner=currency:::INR; Max-Age=864000; Path=/; Expires=Tue, 30 Dec 2025 13:52:41 GMT
+Set-Cookie: ssaboverrides=; Max-Age=43200; Path=/; Expires=Sun, 21 Dec 2025 01:52:41 GMT
+Set-Cookie: abgroup=45310616; Max-Age=2419200; Path=/; Expires=Sat, 17 Jan 2026 13:52:41 GMT; HttpOnly
+Set-Cookie: __Secure-ska=e68c28e9-a019-49b3-a9fe-763d188ad182; Max-Age=63072000; Path=/; Expires=Mon, 20 Dec 2027 13:52:41 GMT; HttpOnly; Secure
+Set-Cookie: device_guid=e68c28e9-a019-49b3-a9fe-763d188ad182; Max-Age=63072000; Path=/; Expires=Mon, 20 Dec 2027 13:52:41 GMT
+X-Download-Options: noopen
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Cache-Control: no-cache, no-store, must-revalidate, private
+Pragma: no-cache
+Expires: -1
+Content-Language: en
+Etag: W/"3db90-u2QlPVXq/f2f2jZxVv0y/dOt1vE"
+X-Envoy-Upstream-Service-Time: 230
+X-Microsite: pokemon
+X-Request-Handler-Origin-Region: ap-southeast-1
+Content-Encoding: gzip
+X-Cache: Error from cloudfront
+Via: 1.1 d284da8d1d5b71b4ba6fb10c3fe00446.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: DEL51-P4
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: HS9nbGQvoR3w-o_f-Z8rlzxCU6ypVhAK8ZDsd_tUaaBthR_qWYSJzw==
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Accept-Ch: Sec-CH-UA-Model
